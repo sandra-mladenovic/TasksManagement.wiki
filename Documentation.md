@@ -4,7 +4,7 @@ Projects are used to organize tasks into logical units.
 Tasks are used as a child of project. One task can belong to one project and one project can have many tasks. Each task has it’s status(new, in progress, finished). 
 Users and their required roles - Administrator, Project Manager and Developer. 
 
-Administrator can view, create, modify and delete Projects, Tasks and Users.
+Administrator can view, create, modify and delete Projects, Tasks, Users, Roles and Statuses. 
 
 Project Managers can create Projects and Tasks. 
 
